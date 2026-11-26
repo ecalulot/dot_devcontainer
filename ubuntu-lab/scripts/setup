@@ -1,0 +1,5 @@
+#!/bin/bash
+
+/usr/local/bin/mise trust /workspaces/ubuntu-lab/mise.toml && /usr/local/bin/mise install
+
+# /usr/local/bin/mise use -g chezmoi@2.74.2 && /usr/local/bin/mise use -g kubectl@1.37.2
